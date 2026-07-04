@@ -1,0 +1,22 @@
+{
+  "name": "rs-ts",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "rs-ts": "src/index.ts"
+  },
+  "scripts": {
+    "build:native": "napi build --platform --release --js index.js --dts index.d.ts native/",
+    "build": "bun run build:native",
+    "dev": "bun run src/index.ts",
+    "bench": "bun run src/index.ts bench",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^2.18.0",
+    "@types/bun": "^1.1.0",
+    "typescript": "^5.5.0"
+  },
+  "trustedDependencies": ["@napi-rs/cli"]
+}

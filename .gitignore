@@ -1,0 +1,6 @@
+node_modules/
+target/
+native/*.node
+native/index.js
+native/index.d.ts
+bun.lock
